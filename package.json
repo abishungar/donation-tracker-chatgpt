@@ -1,0 +1,1 @@
+{"name":"donation-tracker","version":"1.1.0","type":"module","scripts":{"dev":"node --watch server.js","start":"node server.js","setup":"node setup.js","reset-demo":"node setup.js --reset"},"engines":{"node":">=20 <22"},"dependencies":{"bcryptjs":"^2.4.3","dotenv":"^16.4.5","express":"^4.19.2","express-session":"^1.18.0","pg":"^8.12.0"}}
